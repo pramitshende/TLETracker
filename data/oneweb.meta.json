@@ -1,0 +1,9 @@
+{
+  "group_key": "oneweb",
+  "group": "oneweb",
+  "format": "TLE",
+  "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=oneweb&FORMAT=TLE",
+  "saved_file": "data\\oneweb.tle",
+  "fetched_utc": "2026-02-18T04:50:17Z",
+  "bytes": 109368
+}

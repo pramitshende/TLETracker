@@ -1,0 +1,9 @@
+{
+  "group_key": "globalstar",
+  "group": "globalstar",
+  "format": "TLE",
+  "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=globalstar&FORMAT=TLE",
+  "saved_file": "data\\globalstar.tle",
+  "fetched_utc": "2026-02-18T04:50:19Z",
+  "bytes": 14280
+}

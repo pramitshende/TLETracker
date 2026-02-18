@@ -1,0 +1,9 @@
+{
+  "group_key": "iridium",
+  "group": "iridium",
+  "format": "TLE",
+  "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=iridium&FORMAT=TLE",
+  "saved_file": "data\\iridium.tle",
+  "fetched_utc": "2026-02-18T01:03:19Z",
+  "bytes": 4872
+}

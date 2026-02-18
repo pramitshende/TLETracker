@@ -1,0 +1,9 @@
+{
+  "group_key": "starlink",
+  "group": "starlink",
+  "format": "TLE",
+  "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=starlink&FORMAT=TLE",
+  "saved_file": "data\\starlink.tle",
+  "fetched_utc": "2026-02-18T04:50:16Z",
+  "bytes": 1604400
+}

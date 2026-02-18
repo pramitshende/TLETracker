@@ -1,0 +1,9 @@
+{
+  "group_key": "kuiper",
+  "group": "kuiper",
+  "format": "TLE",
+  "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=kuiper&FORMAT=TLE",
+  "saved_file": "data\\kuiper.tle",
+  "fetched_utc": "2026-02-18T04:50:18Z",
+  "bytes": 30072
+}
